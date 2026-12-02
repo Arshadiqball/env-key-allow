@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "INVOICE_LIMIT",
+    "LOG_LEVEL",
+    "DATABASE_HOST"
+  ],
+  "used": [
+    "INVOICE_LIMIT",
+    "LOG_LEVEL"
+  ]
+}
